@@ -56,12 +56,21 @@ if ( ! function_exists( 'thetcube_enqueue_assets' ) ) {
 			true
 		);
 
-		if ( is_front_page() || is_home() || is_page_template( 'home.php' ) ) {
+		if ( is_front_page() || is_page_template( 'home.php' ) ) {
 			wp_enqueue_style(
 				'thetcube-home',
 				$theme_uri . '/assets/css/home.css',
 				array( 'thetcube-style' ),
 				filemtime( $theme_dir . '/assets/css/home.css' )
+			);
+		}
+
+		if ( is_home() || is_archive() || is_singular( 'post' ) ) {
+			wp_enqueue_style(
+				'thetcube-blog',
+				$theme_uri . '/assets/css/blog.css',
+				array( 'thetcube-style' ),
+				filemtime( $theme_dir . '/assets/css/blog.css' )
 			);
 		}
 
