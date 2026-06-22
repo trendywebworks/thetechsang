@@ -7,13 +7,12 @@
 
 get_header();
 
-$archive_title       = get_the_archive_title();
+$archive_title       = is_category() ? single_cat_title( '', false ) : get_the_archive_title();
 $archive_description = get_the_archive_description();
 ?>
 <div class="tcube-page tcube-page--blog-archive">
 	<section class="tcube-blog-hero" aria-labelledby="tcube-blog-archive-title">
 		<div class="tcube-container tcube-blog-hero__inner">
-			<p class="tcube-blog-hero__eyebrow"><?php esc_html_e( 'Blog Archive', 'thetcube' ); ?></p>
 			<h1 id="tcube-blog-archive-title" class="tcube-blog-hero__title"><?php echo wp_kses_post( $archive_title ); ?></h1>
 			<?php if ( ! empty( $archive_description ) ) : ?>
 				<div class="tcube-blog-hero__summary"><?php echo wp_kses_post( $archive_description ); ?></div>

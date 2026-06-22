@@ -21,13 +21,11 @@ while ( have_posts() ) :
 							<span aria-hidden="true">/</span>
 							<span><?php echo wp_kses_post( get_the_category_list( ', ' ) ); ?></span>
 						<?php endif; ?>
+						<span aria-hidden="true">/</span>
+						<span><?php esc_html_e( 'By', 'thetcube' ); ?> <?php the_author(); ?></span>
 					</div>
 
 					<h1 class="tcube-single-hero__title"><?php the_title(); ?></h1>
-
-					<?php if ( has_excerpt() ) : ?>
-						<p class="tcube-single-hero__excerpt"><?php echo esc_html( get_the_excerpt() ); ?></p>
-					<?php endif; ?>
 				</div>
 
 				<?php if ( has_post_thumbnail() ) : ?>
@@ -40,11 +38,6 @@ while ( have_posts() ) :
 
 		<div class="tcube-blog-single-body">
 			<div class="tcube-container tcube-blog-single-body__inner">
-				<div class="tcube-blog-single__byline">
-					<span><?php esc_html_e( 'Written by', 'thetcube' ); ?></span>
-					<strong><?php the_author(); ?></strong>
-				</div>
-
 				<div class="tcube-blog-content">
 					<?php
 					the_content();
