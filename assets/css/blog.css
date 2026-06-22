@@ -217,22 +217,24 @@
 .tcube-single-hero__inner {
 	display: flex;
 	flex-direction: column;
-	align-items: center;
+	align-items: flex-start;
 	gap: 32px;
-	text-align: center;
+	text-align: left;
 }
 
 .tcube-single-hero__content {
+	width: 100%;
 	max-width: 980px;
 }
 
 .tcube-single-hero__content .tcube-blog-meta {
-	justify-content: center;
+	justify-content: flex-start;
 }
 
 .tcube-single-hero__media {
 	margin: 0;
-	width: min(100%, 980px);
+	width: 100%;
+	max-width: 980px;
 }
 
 .tcube-single-hero__media img {
@@ -250,8 +252,8 @@
 }
 
 .tcube-blog-single-body__inner {
-	max-width: 760px;
-	text-align: center;
+	max-width: 980px;
+	text-align: left;
 }
 
 .tcube-blog-content {
@@ -324,7 +326,7 @@
 	background: #ffffff;
 	border: 1px solid rgba(18, 18, 18, 0.08);
 	border-radius: 8px;
-	text-align: center;
+	text-align: left;
 }
 
 .tcube-blog-tags__list {
@@ -332,7 +334,7 @@
 	flex-wrap: wrap;
 	gap: 10px;
 	margin-top: 12px;
-	justify-content: center;
+	justify-content: flex-start;
 }
 
 .tcube-blog-tags a {
@@ -376,7 +378,7 @@
 }
 
 .tcube-post-nav__item--next {
-	text-align: right;
+	text-align: left;
 }
 
 @media (max-width: 1024px) {
