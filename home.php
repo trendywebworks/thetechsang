@@ -7,12 +7,11 @@ get_header();
 
 if ( is_home() && ! is_front_page() ) :
 	$posts_page_id = (int) get_option( 'page_for_posts' );
-	$archive_title = $posts_page_id ? get_the_title( $posts_page_id ) : __( 'Blog Archive', 'thetcube' );
+	$archive_title = $posts_page_id ? get_the_title( $posts_page_id ) : __( 'Blog', 'thetcube' );
 	?>
 	<div class="tcube-page tcube-page--blog-archive">
 		<section class="tcube-blog-hero" aria-labelledby="tcube-blog-archive-title">
 			<div class="tcube-container tcube-blog-hero__inner">
-				<p class="tcube-blog-hero__eyebrow"><?php esc_html_e( 'Insights', 'thetcube' ); ?></p>
 				<h1 id="tcube-blog-archive-title" class="tcube-blog-hero__title"><?php echo esc_html( $archive_title ); ?></h1>
 				<p class="tcube-blog-hero__summary"><?php esc_html_e( 'Practical perspectives on workplace learning, technology, capability building, and the people shaping modern teams.', 'thetcube' ); ?></p>
 			</div>

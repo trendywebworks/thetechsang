@@ -33,12 +33,8 @@ if ( ! defined( 'ABSPATH' ) ) {
 			<a href="<?php the_permalink(); ?>"><?php the_title(); ?></a>
 		</h2>
 
-		<div class="tcube-blog-card__excerpt">
-			<?php the_excerpt(); ?>
-		</div>
-
 		<a class="tcube-blog-card__link" href="<?php the_permalink(); ?>">
-			<?php esc_html_e( 'Read article', 'thetcube' ); ?>
+			<?php esc_html_e( 'Read Article', 'thetcube' ); ?>
 		</a>
 	</div>
 </article>
