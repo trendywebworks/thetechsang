@@ -25,7 +25,7 @@ get_header();
 				__( '<h3>Hello Organizations / Companies:</h3>', 'thetcube' ),
 				__( 'Looking for experienced trainers for employee learning, upskilling, or workshops? Connect with TECH SANG for practical training solutions across industries and domains.', 'thetcube' ),
 			),
-			'phone_html'      => '<a class="contact-main__phone" href="tel:+918008001654">+91 80080 01654</a>',
+			'phone_html'      => '<a class="contact-main__phone" href="tel:+918008001654">+91 80080 01654</a><a class="contact-main__email" href="mailto:info@thetechsang.com">info@thetechsang.com</a>',
 			'image'           => get_template_directory_uri() . '/assets/images/contact/hero-contact.webp',
 			'image_alt'       => __( 'TECH SANG training collaboration', 'thetcube' ),
 			'image_width'     => 928,

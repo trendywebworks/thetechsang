@@ -54,7 +54,8 @@
 	color: #555555;
 }
 
-.contact-main__phone {
+.contact-main__phone,
+.contact-main__email {
 	display: inline-flex;
 	margin-top: 25px;
 	font-size: 30px;
@@ -64,6 +65,11 @@
 	text-decoration: underline;
 	text-decoration-thickness: 1px;
 	text-underline-offset: 4px;
+}
+
+.contact-main__email {
+	display: flex;
+	width: fit-content;
 }
 
 @media (max-width: 1366px) {
@@ -108,7 +114,8 @@
 		font-size: 22px;
 	}
 
-	.contact-main__phone {
+	.contact-main__phone,
+	.contact-main__email {
 		font-size: 28px;
 	}
 }
@@ -131,7 +138,8 @@
 		font-size: 20px;
 	}
 
-	.contact-main__phone {
+	.contact-main__phone,
+	.contact-main__email {
 		margin-top: 18px;
 		font-size: 24px;
 	}
