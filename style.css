@@ -605,7 +605,10 @@ img {
 
 .tcube-footer__brand {
 	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
 	justify-content: center;
+	gap: 18px;
 }
 
 .tcube-footer__logo-link {
@@ -833,6 +836,10 @@ img {
 	.tcube-footer__bottom p {
 		font-size: 14px;
 		text-align: center;
+	}
+
+	.tcube-footer__brand {
+		gap: 14px;
 	}
 
 	.tcube-footer__social svg {
